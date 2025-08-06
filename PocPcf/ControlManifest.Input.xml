@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest>
+  <control namespace="PocPcf"
+           constructor="PocPcf"
+           version="0.0.1"
+           display-name-key="PocPcf"
+           description-key="PocPcf description"
+           control-type="standard">
+
+    <!-- Declaração de uso de serviços externos. Mantido como false. -->
+    <external-service-usage enabled="false" />
+
+    <!-- Propriedade de exemplo obrigatória, ligada a um campo de texto de linha única -->
+
+    
+     <property name="controlValue"
+              display-name-key="Control_Value"
+              description-key="Control_Value_Description"
+              of-type="SingleLine.Text"
+              usage="bound"
+              required="true" />
+
+    <!-- Recursos usados pelo controle -->
+    <resources>
+      <code path="index.ts" order="1" />
+      <!-- Você pode incluir CSS e strings aqui -->
+      <!-- <css path="css/PocPcf.css" order="1" /> -->
+      <!-- <resx path="strings/PocPcf.1033.resx" version="1.0.0" /> -->
+    </resources>
+
+    <!-- Você pode habilitar recursos nativos do dispositivo ou WebAPI aqui -->
+    <!--
+    <feature-usage>
+      <uses-feature name="WebAPI" required="true" />
+    </feature-usage>
+    -->
+
+  </control>
+</manifest>
